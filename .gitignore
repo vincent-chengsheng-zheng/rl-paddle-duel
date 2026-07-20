@@ -1,0 +1,25 @@
+# RL Paddle Duel — vendored repo .gitignore
+# 完整 repo 在 ~/.gitdirs/rl-paddle-duel.git(worktree 指回此目录);操作走 gitrepo。
+
+# Jupyter 缓存
+.ipynb_checkpoints/
+**/__pycache__/
+*.pyc
+
+# 模型权重 / checkpoint(大文件,神经网络阶段产出;放云盘给链接,别塞 repo)
+# 注意:Q-table(.npy/.npz)是 tabular level 要提交的产出,故意不排——它小、且是交付物。
+*.pth
+*.ckpt
+*.safetensors
+*.pt
+
+# 训练产出(Q-table 若变大可解除;先排通用大产出)
+runs/
+wandb/
+*.log
+
+# 系统
+.DS_Store
+
+# 非官方:我自己整理的中文摘要,不进 repo(留磁盘自用)
+Project Starter Code/项目中文介绍.md
